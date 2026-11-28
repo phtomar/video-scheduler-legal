@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – {{APP_NAME}}</title>
+<style>
+:root{--bg:#fff;--fg:#1c1c1e;--muted:#5c5c63;--line:#e3e3e8;--link:#0b57d0}
+@media (prefers-color-scheme: dark){:root{--bg:#161618;--fg:#ececf0;--muted:#a0a0a8;--line:#2e2e33;--link:#8ab4f8}}
+html{background:var(--bg)}
+body{max-width:760px;margin:0 auto;padding:32px 20px 64px;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--fg);background:var(--bg)}
+h1{font-size:1.8rem;margin:0 0 4px}h2{font-size:1.15rem;margin:32px 0 8px}
+p,li{margin:8px 0}ul{padding-left:22px}
+.muted{color:var(--muted);font-size:.92rem}
+a{color:var(--link)}
+nav{border-top:1px solid var(--line);margin-top:40px;padding-top:14px;font-size:.92rem}
+nav a{margin-right:16px}
+code{background:var(--line);padding:1px 5px;border-radius:4px;font-size:.92em}
+</style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+<p class="muted">{{APP_NAME}} · Last updated: November 28, 2026</p>
+
+<h2>1. Overview</h2>
+<p>{{APP_NAME}} (“the App”) is a personal desktop tool that lets its owner schedule and upload their own videos to their own YouTube channel, Facebook Page, Instagram professional account and TikTok account. The App runs entirely on the owner’s computer. The developer does not operate any server or cloud service for the App and does <strong>not</strong> receive, collect, store or sell any user data.</p>
+
+<h2>2. Information the App handles</h2>
+<p>The following information is handled only on the owner’s own computer:</p>
+<ul>
+<li>Video files and their text (titles, descriptions, hashtags, thumbnails) from the folder the user chooses.</li>
+<li>Authorization tokens issued by Google, Meta and TikTok after the user logs in. They are saved in local files on the user’s computer.</li>
+<li>Basic account details returned by the platforms that are needed to publish: Facebook Page ID and name, Instagram account ID and username, and TikTok creator information (display name, allowed privacy options, posting limits).</li>
+<li>The posting schedule, settings and activity log, kept in local files.</li>
+</ul>
+
+<h2>3. How the information is used</h2>
+<p>Information is used only to carry out actions the user requests: uploading, scheduling and publishing the user’s own videos, and showing the status of those actions. It is not used for advertising, profiling, analytics or any other purpose.</p>
+
+<h2>4. Sharing</h2>
+<p>The App sends videos and captions directly from the user’s computer to the official APIs of the platforms the user has connected (YouTube, Facebook, Instagram, TikTok). Nothing is shared with the developer or with any other third party, and nothing is sold.</p>
+
+<h2>5. Google and YouTube</h2>
+<p>The App’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. The App requests only the permission needed to upload videos to the user’s own channel. The App uses YouTube API Services; by using it you also agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>6. Meta (Facebook and Instagram)</h2>
+<p>Page and Instagram permissions are used only to publish the user’s own videos to the Facebook Page and Instagram professional account that the user connected. The App follows the Meta Platform Terms.</p>
+
+<h2>7. TikTok</h2>
+<p>TikTok permissions are used only to send the user’s own videos to their TikTok account, either as a draft in their TikTok inbox or as a post, depending on the user’s setting. The App follows the TikTok developer terms.</p>
+
+<h2>8. Storage, security and retention</h2>
+<p>All data stays on the user’s computer until the user deletes it. The user is responsible for protecting their computer and the token files the App creates. Anyone with access to those files could act on the connected accounts, so they should be kept private.</p>
+
+<h2>9. Your choices</h2>
+<ul>
+<li><strong>Revoke access:</strong> remove the App from your Google Account permissions (<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>), from the connected apps or business integrations in your Facebook settings, and from the app permissions in your TikTok settings.</li>
+<li><strong>Delete local data:</strong> delete the App’s files on your computer (see the <a href="data-deletion.html">Data Deletion</a> page).</li>
+</ul>
+
+<h2>10. Children</h2>
+<p>The App is not directed to children, and it must only be used by people old enough to hold the connected accounts under each platform’s rules.</p>
+
+<h2>11. Changes</h2>
+<p>This policy may be updated from time to time. The “Last updated” date above shows the latest version.</p>
+
+<h2>12. Contact</h2>
+<p>Questions about this policy: <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a></p>
+
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="data-deletion.html">Data Deletion</a></nav>
+</body>
+</html>
